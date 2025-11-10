@@ -1,0 +1,378 @@
+<!-- @format -->
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="author" content="Abduolbasid" />
+		<meta
+			name="Description"
+			href="#"
+			content="This page contains all the things i am learning about Html, css and Javascript" />
+		<link rel="icon" href="../Images/html5.jpg" type="image" />
+		<link rel="stylesheet" href="../CSS/main.css" />
+		<title>Document</title>
+	</head>
+	<body>
+		<header>
+			<h1>My Goals for the month</h1>
+
+			<!-- <nav aria-labelledby="primary-navigation">
+				<h2 id="primary-navigation">Primary Navigation</h2>
+				THIS IS USED WHEN THE LINKING THE THE NAV TO ANOTHER TAG FOR THE IDENTIFICATION -->
+
+			<nav aria-label="primary-navigation">
+				<!-- WHILE THIS IS USED WHEN USING THE NAV TAG ITSELF -->
+
+				<ul>
+					<li>
+						<a href="#html">Learn HTML</a>
+					</li>
+					<li>
+						<a href="#vacation">Planning a Vacation</a>
+					</li>
+					<li>
+						<a href="#contact">Contact Me</a>
+					</li>
+				</ul>
+			</nav>
+		</header>
+
+		<hr />
+		<main>
+			<article id="html">
+				<h2>I'm ready to learn HTML</h2>
+				<p>This is one of my webpages</p>
+
+				<section>
+					<h3>HTML5</h3>
+					<img
+						src="../Images/HTML5.png"
+						alt="HTML5"
+						title="I am learning html5"
+						width="180"
+						height="200" />
+					<figure>
+						<figcaption>An example of html file code</figcaption>
+						<p>
+							<code>&lt;h1&gt;Hello World!&lt;/h1&gt;</code>
+						</p>
+					</figure>
+				</section>
+
+				<section>
+					<h3>my daily schedule</h3>
+					<p>let me tell you how...</p>
+					<ol>
+						<li>...i learn more about web dev</li>
+						<li>...i plan out my schedule</li>
+						<li>
+							...i use resources form
+							<abbr title="Mozillar Development Network">
+								<a href="https://developer.mozilla.org">MDN</a>
+							</abbr>
+						</li>
+					</ol>
+
+					<aside>
+						<details>
+							<summary>
+								Guess the <mark>number of Hours</mark> I code per day
+							</summary>
+							<p>
+								I start at <time datetime="08:00">8 am</time> and code for
+								<time datetime="PT3H">3 hours</time>
+								every morning
+							</p>
+						</details>
+					</aside>
+					<br />
+					<table>
+						<caption>
+							My Daily schedule
+						</caption>
+						<thead>
+							<tr>
+								<th>&nbsp;</th>
+								<th scope="col">Time</th>
+								<th scope="col">Activity</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<th scope="row">Mornning</th>
+								<td>
+									<time datetime="08:00">8am</time>-
+									<time datetime="11:00">11am</time>
+								</td>
+								<td>Write code</td>
+							</tr>
+							<tr>
+								<th scope="row">Break</th>
+								<td>
+									<time datetime="11:00">11am</time>-
+									<time datetime="12:00">12pm</time>
+								</td>
+								<td>Eat Launch</td>
+							</tr>
+							<tr>
+								<th scope="row">Afternoon</th>
+								<td>
+									<time datetime="12:00">12pm</time>-
+									<time datetime="17:00">5pm</time>
+								</td>
+								<td>Study for other courses</td>
+							</tr>
+							<tr>
+								<th scope="row">Evening</th>
+								<td rowspan="2">All other Time</td>
+								<td>Free Time</td>
+							</tr>
+							<tr>
+								<th scope="row">Night</th>
+								<td>Sleep</td>
+							</tr>
+						</tbody>
+						<tfoot>
+							<tr>
+								<td colspan="3">
+									And thats what i do every 5 days of the week. Just eat, sleep,
+									code ..and recharge!
+								</td>
+							</tr>
+						</tfoot>
+					</table>
+				</section>
+			</article>
+
+			<hr />
+
+			<article id="vacation">
+				<h2>I'm also planning a vacation</h2>
+				<p>I've been working hard and <em>really need a getaway</em></p>
+				<p>i live in Jamaare so i want to visit the river</p>
+
+				<section>
+					<h3>places i do like to visit</h3>
+					<ul>
+						<li>
+							<p>I've heard good things about Kaduna</p>
+							<figure>
+								<img
+									src="../Images/1f66faa27ce67f44cff710e95ac0c925.png"
+									alt="kaduna"
+									title="I want to visit Kaduna State"
+									width="400"
+									height="250"
+									loading="lazy" />
+								<figcaption>Kaduna State</figcaption>
+							</figure>
+						</li>
+						<li>
+							<p>I've heard good things about going here:</p>
+						</li>
+						<li>
+							<address>
+								Dutse <br />
+								Jigawa State <br />
+								Nigeria
+							</address>
+							<figure>
+								<img
+									src="../Images/Snapchat-1871918845.jpg"
+									alt="Jamaare"
+									title="It's 5 O'Clock Somewhere!"
+									width="300"
+									height="400"
+									loading="lazy" />
+								<figcaption>Faculty of Computing, FUD</figcaption>
+							</figure>
+						</li>
+					</ul>
+				</section>
+				<!-- TODO: Add more places -->
+
+				<section>
+					<h3>places i want to avoid</h3>
+					<dl>
+						<dt>Takai</dt>
+						<dd>I hear is a <strong>village</strong></dd>
+
+						<dt>Niger</dt>
+						<dd>Nothing special about it</dd>
+
+						<dt>Ghana</dt>
+						<dd>same as Niger</dd>
+					</dl>
+				</section>
+			</article>
+
+			<hr />
+
+			<article id="Contact">
+				<h2>Contact Me</h2>
+				<p>I'd clearly want to hear from you!</p>
+
+				<form action="https://httpbin.org/get" method="get">
+					<fieldset>
+						<legend>Personal Info</legend>
+						<p>
+							<label for="UserName">First Name:</label>
+							<input
+								type="text"
+								id="UserName"
+								name="UserName"
+								placeholder="e.g, Abduol"
+								autocomplete="on"
+								required
+								autofocus />
+						</p>
+						<p>
+							<label for="LastName">Last Name:</label>
+							<input
+								type="text"
+								id="LastName"
+								name="LastName"
+								placeholder="e.g, Deo"
+								autocomplete="on"
+								required />
+						</p>
+						<p>
+							<label for="Password">Password:</label>
+							<input
+								type="password"
+								id="Password"
+								name="Password"
+								placeholder="your secret"
+								required />
+						</p>
+						<p>
+							<label for="Phone">Phone:</label>
+							<input
+								type="tel"
+								id="Phone"
+								name="Phone"
+								placeholder="88888888888"
+								pattern="[0-9]{3}[0-9]{4}[0-9]{4}"
+								required />
+						</p>
+						<p>
+							<label for="Decade">Favorive Decade:</label>
+							<input
+								type="number"
+								id="Decade"
+								name="Decade"
+								placeholder="88888888888"
+								min="1950"
+								max="2020"
+								step="10"
+								value="1980" />
+						</p>
+
+						<!-- <p>
+						<label for="coffee">Favorite Coffee:</label>
+						<select name="coffee" id="coffee">
+							<optgroup label="Coffees">
+								<option value="regular coffee">Regular Coffee</option>
+								<option value="iced coffee">Iced Coffee</option>
+							</optgroup>
+							<optgroup label="Expresso Drinks">
+								<option value="latte" selected>Latte</option>
+								<option value="cappuccino">Cappuccino</option>
+								<option value="cortado">Cortado</option>
+								<option value="americano">Americano</option>
+							</optgroup>
+							<optgroup>
+								<option value="other">Other</option>
+							</optgroup>
+						</select>
+					</p> -->
+						<p>
+							<label for="coffee">Favorite Coffee:</label>
+							<input type="text" name="coffee" id="coffee" list="coffee-list" />
+							<datalist id="coffee-list">
+								<option value="coffee"></option>
+								<option value="latte"></option>
+								<option value="espresso"></option>
+								<option value="cortado"></option>
+								<option value="americano"></option>
+								<option value="other"></option>
+							</datalist>
+						</p>
+					</fieldset>
+					<br />
+					<fieldset>
+						<legend>What is your Favorite Food?</legend>
+						<p>
+							<input type="radio" name="Food" id="tacos" value="tacos" />
+							<label for="tacos">Tacos</label>
+						</p>
+						<p>
+							<input type="radio" name="Food" id="pizza" value="pizza" />
+							<label for="pizza">Pizza</label>
+						</p>
+						<p>
+							<input type="radio" name="Food" id="other" value="other" />
+							<label for="other">Other</label>
+						</p>
+					</fieldset>
+					<fieldset>
+						<legend>Do you have Pets?</legend>
+						<p>
+							<input type="checkbox" name="pets" id="dog" value="dog " />
+							<label for="dog">Dog</label>
+						</p>
+						<p>
+							<input type="checkbox" name="pets" id="cat" value="cat " />
+							<label for="cat">Cat</label>
+						</p>
+						<p>
+							<input type="checkbox" name="pets" id="fish" value="fish " />
+							<label for="fish">Fish</label>
+						</p>
+						<p>
+							<input
+								type="checkbox"
+								name="pets"
+								id="otherpet"
+								value="otherpet " />
+							<label for="otherpet">Other</label>
+						</p>
+					</fieldset>
+					<br />
+					<fieldset>
+						<legend>Send Me A Note</legend>
+						<label for="massage">Your Massage:</label>
+						<br />
+						<textarea
+							name="message"
+							id="message"
+							cols="30"
+							rows="4"
+							placeholder="Type Your Message Here"></textarea>
+					</fieldset>
+					<br />
+					<fieldset>
+						<button type="submit">Submit</button>
+						<button
+							type="submit"
+							formaction="https://httpbin.org/post"
+							formmethod="post">
+							Post
+						</button>
+						<button type="reset">Reset</button>
+					</fieldset>
+				</form>
+			</article>
+		</main>
+
+		<hr />
+
+		<footer>
+			<p>&lt;&lt;&lt; &copy;<a href="about.html">Abduol</a> &gt;&gt;&gt;</p>
+			<p>
+				<a href="#">Back to top</a>
+			</p>
+		</footer>
+	</body>
+</html>
